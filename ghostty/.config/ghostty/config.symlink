@@ -49,10 +49,12 @@ font-size = 13
 # which switches the cursor to a bar at every zsh prompt "regardless of this
 # configuration" (steady or blinking depending on cursor-style-blink). Turning
 # that one feature off lets the two settings above apply at the prompt too.
+# The same line also enables ssh-env/ssh-terminfo, so remote hosts (e.g. the
+# HA SSH add-on) understand Ghostty's TERM and line editing doesn't garble.
 # Read when a shell starts, so open a new window/tab after changing any of these.
 cursor-style = block
 cursor-style-blink = false
-shell-integration-features = no-cursor
+shell-integration-features = no-cursor,ssh-env,ssh-terminfo
 
 # --- Window size ---
 # These are the iTerm values, kept commented for reference: Columns 80,
